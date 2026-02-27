@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Devanagari Font Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Poppins:wght@100;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Custom Font Family Showcase</h1>
+            <p>Replicating the bold geometric style of the "Indian Overseas Bank" logo.</p>
+        </header>
+
+        <section class="comparison">
+            <h2>Reference Image Style</h2>
+            <div class="reference-box">
+                <!-- We can't display the user's image directly here as an <img> unless we have a local path that's accessible, but we can describe it or use a placeholder -->
+                <p class="description">Matching: <strong>इण्डियन ओवरसीज़ बैंक</strong></p>
+            </div>
+
+            <h2>Replicated Style (Anek Devanagari Bold)</h2>
+            <div class="font-preview style-anek">
+                इण्डियन ओवरसीज़ बैंक
+            </div>
+
+            <h2>Replicated Style (Poppins Bold)</h2>
+            <div class="font-preview style-poppins">
+                इण्डियन ओवरसीज़ बैंक
+            </div>
+        </section>
+
+        <section class="playground">
+            <h2>Try Your Text</h2>
+            <input type="text" id="userInput" placeholder="यहाँ टाइप करें (Type here)..." value="इण्डियन ओवरसीज़ बैंक">
+            <div class="previews">
+                <div class="preview-item">
+                    <span>Anek Devanagari</span>
+                    <div id="previewAnek" class="font-preview style-anek">इण्डियन ओवरसीज़ बैंक</div>
+                </div>
+                <div class="preview-item">
+                    <span>Poppins</span>
+                    <div id="previewPoppins" class="font-preview style-poppins">इण्डियन ओवरसीज़ बैंक</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="details">
+            <h2>Design Notes</h2>
+            <ul>
+                <li><strong>Geometric Structure:</strong> The font uses circular and square base forms.</li>
+                <li><strong>Stroke Weight:</strong> Extra-bold/Black weight (800-900).</li>
+                <li><strong>Terminals:</strong> Sharp transitions and monolinear stroke thickness.</li>
+            </ul>
+        </section>
+    </div>
+
+    <script>
+        const input = document.getElementById('userInput');
+        const previewAnek = document.getElementById('previewAnek');
+        const previewPoppins = document.getElementById('previewPoppins');
+
+        input.addEventListener('input', () => {
+            previewAnek.textContent = input.value || 'इण्डियन ओवरसीज़ बैंक';
+            previewPoppins.textContent = input.value || 'इण्डियन ओवरसीज़ बैंक';
+        });
+    </script>
+</body>
+</html>
